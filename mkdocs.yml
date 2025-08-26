@@ -1,4 +1,7 @@
 site_name: CM Docs
+site_url: https://codingmindseattle.github.io/documentation/
+repo_name: documentation
+repo_url: https://github.com/codingmindseattle/documentation
 theme:
   name: material
   features:
